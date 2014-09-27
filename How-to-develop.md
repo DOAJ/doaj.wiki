@@ -31,4 +31,39 @@ Check everything is OK. Check that the drone build for that branch was successfu
 
 # Do a hotfix
 
+Read about hotfixes in git flow: http://danielkummer.github.io/git-flow-cheatsheet/#hotfixes
+
+Since we have public code review, we modify the procedure a bit - one person has to start the hotfix and another finishes it. Both do so locally. Here's how:
+
+## Starting a codefix
+
+The person who wants to make a hotfix does:
+
+    git flow hotfix start issue123
+
+(Name the hotfix after whatever it is you're fixing, doesn't have to be an issue num if there isn't an issue for it).
+
+Then publish it for public review:
+
+    git flow hotfix publish issue123
+
+Finally, go on github and issue a pull request against **master** based on the branch you just pushed.
+
+## Merging a codefix
+
+If you see a pull request for a hotfix:
+
+    git pull
+    git checkout hotfix/issue123
+
+Test that everything's OK and the desired effect is achieved. Then merge it:
+
+    git flow hotfix finish issue123
+
+This will merge it into ```master``` and ```develop```, in that order.
+
+Push all branches. (Checkout master, push, checkout develop, push.)
+
+Close the pull request on github afterwards and delete the hotfix branch from github. Do not use github's UI to merge hotfixes, just use git flow locally.
+
 # Make a release branch
