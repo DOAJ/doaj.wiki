@@ -66,4 +66,18 @@ Push all branches. (Checkout master, push, checkout develop, push.)
 
 Close the pull request on github afterwards and delete the hotfix branch from github. Do not use github's UI to merge hotfixes, just use git flow locally.
 
+## But it's really urgent
+
+OK then, just
+
+    git flow hotfix start issue123
+    # do the fix
+    git flow hotfix finish issue123
+    git checkout master
+    git push
+    git checkout develop
+    git push
+
+Email emanuil@cottagelabs.com to get it rolled out ASAP. (It is urgent, right?)
+
 # Make a release branch
