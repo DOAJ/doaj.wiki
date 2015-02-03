@@ -74,6 +74,8 @@ This will merge it into ```production``` and ```develop```, in that order.
 
 Push all branches. (Checkout production, push, checkout develop, push.)
 
+Push the tags ```git push --tags```.
+
 Close the pull request on github afterwards and delete the hotfix branch from github. Do not use github's UI to merge hotfixes, just use git flow locally.
 
 ## But it's really urgent
@@ -87,7 +89,10 @@ OK then, just
     git push
     git checkout develop
     git push
+    git push --tags
 
 Email emanuil@cottagelabs.com to get it rolled out ASAP. (It is urgent, right?)
 
 # Make a release branch
+
+TODO
