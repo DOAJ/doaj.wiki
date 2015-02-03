@@ -13,7 +13,7 @@ The branch for "bringing forth production releases" is called ```production```. 
 ```
 git checkout develop
 git pull
-git checkout -b 300_incredible_feature  # 300 == issue num
+git checkout -b feature/300_incredible_feature  # 300 == issue num
 ```
 
 Make some awesome changes.
@@ -22,9 +22,9 @@ Make some awesome changes.
 git push  # follow the resulting to push your branch up to github
 ```
 
-Go to drone.io and check your build. You can track its progress in real-time, and you will also get an email.
+Go to codeship.com and check your build. You can track its progress in real-time, and you will also get an email.
 
-If the tests pass on Drone, make a pull request against develop on github. Put a link to the Drone build in the text of the pull req.
+If the tests pass on Codeship, make a pull request against develop on github.
 
 ## Update a pull request
 
@@ -49,13 +49,13 @@ Since we have public code review, we modify the procedure a bit - one person has
 
 The person who wants to make a hotfix does:
 
-    git flow hotfix start issue123
+    git flow hotfix start 2015-02-03_1136_issue123_fix_blah
 
 (Name the hotfix after whatever it is you're fixing, doesn't have to be an issue num if there isn't an issue for it).
 
 Then publish it for public review:
 
-    git flow hotfix publish issue123
+    git flow hotfix publish 2015-02-03_1136_issue123_fix_blah
 
 Finally, go on github and issue a pull request against **production** based on the branch you just pushed.
 
@@ -64,11 +64,11 @@ Finally, go on github and issue a pull request against **production** based on t
 If you see a pull request for a hotfix:
 
     git pull
-    git checkout hotfix/issue123
+    git checkout hotfix/2015-02-03_1136_issue123_fix_blah
 
 Test that everything's OK and the desired effect is achieved. Then merge it:
 
-    git flow hotfix finish issue123
+    git flow hotfix finish 2015-02-03_1136_issue123_fix_blah
 
 This will merge it into ```production``` and ```develop```, in that order.
 
@@ -82,9 +82,9 @@ Close the pull request on github afterwards and delete the hotfix branch from gi
 
 OK then, just
 
-    git flow hotfix start issue123
+    git flow hotfix start 2015-02-03_1136_issue123_fix_blah
     # do the fix
-    git flow hotfix finish issue123
+    git flow hotfix finish 2015-02-03_1136_issue123_fix_blah
     git checkout production
     git push
     git checkout develop
