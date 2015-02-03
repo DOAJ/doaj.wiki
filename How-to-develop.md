@@ -1,3 +1,13 @@
+# Set up git flow
+
+```
+sudo apt-get install git-flow
+cd <doaj repo>
+git flow init  # add -f to redo git flow config if you make a mistake or need to update it
+```
+
+The branch for "bringing forth production releases" is called ```production```. The branch for next-release development is called ```develop```. Everything else is as per the defaults.
+
 # Develop a new feature
 
 ```
@@ -47,7 +57,7 @@ Then publish it for public review:
 
     git flow hotfix publish issue123
 
-Finally, go on github and issue a pull request against **master** based on the branch you just pushed.
+Finally, go on github and issue a pull request against **production** based on the branch you just pushed.
 
 ## Merging a codefix
 
@@ -60,9 +70,9 @@ Test that everything's OK and the desired effect is achieved. Then merge it:
 
     git flow hotfix finish issue123
 
-This will merge it into ```master``` and ```develop```, in that order.
+This will merge it into ```production``` and ```develop```, in that order.
 
-Push all branches. (Checkout master, push, checkout develop, push.)
+Push all branches. (Checkout production, push, checkout develop, push.)
 
 Close the pull request on github afterwards and delete the hotfix branch from github. Do not use github's UI to merge hotfixes, just use git flow locally.
 
@@ -73,7 +83,7 @@ OK then, just
     git flow hotfix start issue123
     # do the fix
     git flow hotfix finish issue123
-    git checkout master
+    git checkout production
     git push
     git checkout develop
     git push
