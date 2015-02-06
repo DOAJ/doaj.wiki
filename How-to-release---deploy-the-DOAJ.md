@@ -1,0 +1,14 @@
+# Prepare
+
+1. do https://github.com/DOAJ/doaj/wiki/How-to-develop#set-up-git-flow
+2. You might have done a hotfix or release - either way you should have a specific tag you can deploy. Remember to push tags up to central repo with ```git push --tags```.
+
+# Release
+
+Clone the sysadmin repo at https://github.com/CottageLabs/sysadmin
+
+```
+cd fabric/doaj
+fab update_doaj:branch=production,tag=thehotfixtag
+fab reload_webserver
+```
