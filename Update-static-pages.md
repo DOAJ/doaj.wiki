@@ -8,7 +8,9 @@
 
 2. make a hotfix named something like 2015-02-03_1702_static_pages - see https://github.com/DOAJ/doaj/wiki/How-to-develop#but-its-really-urgent .
 
-3. finish it and release it - https://github.com/DOAJ/doaj/wiki/How-to-release-a-hotfix
+3. when in the hotfix branch, git merge static_pages . Review that the changes look reasonable by the summary git outputs.
+
+4. finish it and release it - https://github.com/DOAJ/doaj/wiki/How-to-release-a-hotfix
 
 ## Why hotfix
 
