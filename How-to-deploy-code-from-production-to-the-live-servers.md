@@ -12,3 +12,8 @@ cd fabric/doaj
 fab update_doaj:branch=production,tag=thehotfixtag
 fab reload_webserver
 ```
+
+Alternatively, the above steps can also be achieved in one command with:
+```
+fab deploy_live:tag=thehotfixtag
+```
