@@ -31,11 +31,18 @@ Test that everything's OK and the desired effect is achieved. Then merge it:
 
 This will merge it into ```production``` and ```develop```, in that order.
 
-Push all branches. (Checkout production, push, checkout develop, push.)
+Push all branches.
 
-Push the tags ```git push --tags```.
+    git checkout develop
+    git push  # if it's a particularly complex fix you want to see on the test server first, stop here and wait for the build to deploy it, then double-check it on Test
+    git checkout production
+    git push
 
-Close the pull request on github afterwards and delete the hotfix branch from github. Do not use github's UI to merge hotfixes, just use git flow locally.
+Push the tags ```git push --tags```. You must push both the individual branches and push the tags separately, --tags *only* does tags.
+
+If you're having trouble pushing branches due to obsolete local branches, delete the local ones (so they're left on github only) or run this ```git config --global push.default simple```.
+
+Using git flow to finish the hotfix should automatically close the pull request on github and delete the hotfix branch from github. Do not use github's UI to merge hotfixes, just use git flow locally.
 
 ## But it's really urgent
 
