@@ -22,11 +22,11 @@
 
 4. Remove the replica shards (which are needed on live, but on test there are only primaries)
 
-```bash
-curl -XPUT 'localhost:9200/doaj/_settings' -d '
-{
-    "index" : {
-        "number_of_replicas" : 0
-    }
-}'
-```
+    ```bash
+    curl -XPUT 'localhost:9200/doaj/_settings' -d '
+    {
+        "index" : {
+            "number_of_replicas" : 0
+        }
+    }'
+    ```
