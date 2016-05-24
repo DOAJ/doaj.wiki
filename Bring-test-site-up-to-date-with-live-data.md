@@ -1,16 +1,16 @@
 1. Register the backup repo
 
-```bash
-curl -XPUT 'http://localhost:9200/_snapshot/doaj_s3' -d '{
-    "type": "s3",
-    "settings": {
-        "bucket": "doaj-es-backups",
-        "region": "eu-west-1",
-        "access_key": "the access key",
-        "secret_key": "the secret key"
-    }
-}'
-```
+    ```bash
+    curl -XPUT 'http://localhost:9200/_snapshot/doaj_s3' -d '{
+        "type": "s3",
+        "settings": {
+            "bucket": "doaj-es-backups",
+            "region": "eu-west-1",
+            "access_key": "the access key",
+            "secret_key": "the secret key"
+        }
+    }'
+    ```
 
 2. Close the index for writing
 
