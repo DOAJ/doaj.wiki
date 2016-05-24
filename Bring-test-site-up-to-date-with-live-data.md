@@ -1,5 +1,6 @@
 1. Register the backup repo
 
+```bash
 curl -XPUT 'http://localhost:9200/_snapshot/doaj_s3' -d '{
     "type": "s3",
     "settings": {
@@ -9,20 +10,23 @@ curl -XPUT 'http://localhost:9200/_snapshot/doaj_s3' -d '{
         "secret_key": "the secret key"
     }
 }'
+```
 
 2. Close the index for writing
 
-curl -XPOST 'http://localhost:9200/doaj/_close'
+    curl -XPOST 'http://localhost:9200/doaj/_close'
 
 3. Start the backup (replace timestamp below). View list of backups at _snapshot/doaj_s3/_all and take most recent one.
 
-curl -XPOST "http://localhost:9200/_snapshot/doaj_s3/snapshot_YYYY-MM-DD_HHMM/_restore"
+    curl -XPOST "http://localhost:9200/_snapshot/doaj_s3/snapshot_YYYY-MM-DD_HHMM/_restore"
 
 4. Remove the replica shards (which are needed on live, but on test there are only primaries)
 
+```bash
 curl -XPUT 'localhost:9200/doaj/_settings' -d '
 {
     "index" : {
         "number_of_replicas" : 0
     }
 }'
+```
