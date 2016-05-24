@@ -30,3 +30,7 @@
         }
     }'
     ```
+
+5. Delete the backup repo
+
+    `curl -XDELETE localhost:9200/_snapshot/doaj_s3`
