@@ -16,7 +16,7 @@
 
     `curl -XPOST 'http://localhost:9200/doaj/_close'`
 
-3. Start the backup (replace timestamp below). View list of backups at _snapshot/doaj_s3/_all and take most recent one.
+3. Start the restore (replace timestamp below). View list of backups at _snapshot/doaj_s3/_all and take most recent one.
 
     `curl -XPOST "http://localhost:9200/_snapshot/doaj_s3/snapshot_YYYY-MM-DD_HHMM/_restore"`
 
