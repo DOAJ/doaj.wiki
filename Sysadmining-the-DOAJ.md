@@ -12,6 +12,10 @@ To reboot or update all index machines in turn:
         }
     }'
     ```
+    You should see the following response:
+    ```
+    {"acknowledged":true,"persistent":{},"transient":{"cluster":{"routing":{"allocation":{"enable":"none"}}}}}
+    ```
 
 1. Prevent new data from being routed to the machine we are taking offline temporarily, by commenting out its IP address in the ```upstream index``` section of ```/etc/nginx/sites-enabled/gateway``` and reloading ```nginx``` with:
     ```nginx -t && sudo nginx -s reload```
