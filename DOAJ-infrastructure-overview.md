@@ -2,6 +2,24 @@
 
 ![Diagram of the current setup](https://cloud.githubusercontent.com/assets/1190172/21721381/09457884-d420-11e6-93a4-c2b25fc49b7c.png)
 
+## The machines
+
+### Gateway
+
+Serves as HTTP and HTTPS termination point for doaj.org and *.doaj.org. Forwards traffic received on the HTTP and HTTPS ports to the application server.
+
+Accepts traffic on port 9200 as well, and forwards it to one of the 3 index machines using the default nginx algorithm (most probably round robin) for load-balancing a section defined with the phrase "upstream [name, e.g. index_servers]".
+
+### Application server
+
+Runs the DOAJ live application under supervisord. Accepts connections on the HTTP port for that purpose.
+
+Sends requests to "gateway:9200" when it wants to talk to the Elasticsearch cluster.
+
+### Index machines
+
+House the Elasticsearch cluster. Accept connections on ports 9200 from the gateway (for HTTP interactions with ES) and 9300 (for intra-cluster communication between the 3 index machines).
+
 ## Replication
 
 ### The replication repository
