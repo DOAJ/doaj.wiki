@@ -1,0 +1,17 @@
+# How To Modify the Application Form
+
+## Adding a new field
+
+* Add the new field definition to the form in formcontext/form.py
+* Add the field name to the renderer in the relevant render group in formcontext/render.py
+* Add the field to the application (and journal) model object struct
+* Add the field to the application (and journal) API struct
+* Add getters and setters to the application/journal model object
+* Add field to incoming/outgoing form crosswalks in formcontext/xwalk.py
+* Check the application to journal conversion in models/application.py:make_journal
+* Update the test fixture for the model object and the form info
+
+
+## Modifying the choices for a field
+
+* Modify the Choices method to return the appropriate choices for the field
