@@ -10,9 +10,13 @@
 * Add field to incoming/outgoing form crosswalks in formcontext/xwalk.py
 * Check the application to journal conversion in models/application.py:make_journal
 * Update the test fixture for the model object and the form info
+* Update the tests which look at number of questions
 * Run the tests!
 
 
 ## Modifying the choices for a field
 
 * Modify the Choices method to return the appropriate choices for the field
+* Check the default value selection methods in Choices to ensure they return the right thing
+* Check the application (and journal) model object struct for allowed_values
+* Check the application (and journal) API struct for allowed_values
