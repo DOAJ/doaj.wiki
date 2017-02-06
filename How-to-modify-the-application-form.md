@@ -4,6 +4,7 @@
 
 * Add the new field definition to the form in formcontext/form.py
 * Add the field name to the renderer in the relevant render group in formcontext/render.py
+    * If this is a conditional field you also need to put it in suggestions_and_journals.js
 * Add the field to the application (and journal) model object struct
 * Add the field to the application (and journal) API struct
 * Add getters and setters to the application/journal model object
