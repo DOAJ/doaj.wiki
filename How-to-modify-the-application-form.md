@@ -7,7 +7,7 @@
 * Add the field to the application (and journal) model object struct
 * Add the field to the application (and journal) API struct
 * Add getters and setters to the application/journal model object
-* Add field to incoming/outgoing form crosswalks in formcontext/xwalk.py
+* Add field to incoming/outgoing form crosswalks for application (and journal) in formcontext/xwalk.py
 * Check the application to journal conversion in models/application.py:make_journal
 * Update the test fixture for the model object and the form info
 * Update the tests which look at number of questions
