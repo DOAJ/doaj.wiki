@@ -1,4 +1,4 @@
-# Release updated static_pages that @dommitchell edits
+# Release updated static_pages
 
 1. Review that the latest commits in static_pages make sense.
 
