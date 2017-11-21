@@ -1,0 +1,1 @@
+* No bare exceptions.  Always specify an exception class, even if it is Exception
