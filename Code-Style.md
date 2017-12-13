@@ -5,3 +5,4 @@
 * All code should log its actions
 * Inline/method documentation 
 * Feature documentation
+* Feature should be togglable/possible to disable if possible and it makes sense
