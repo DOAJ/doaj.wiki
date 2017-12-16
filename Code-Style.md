@@ -6,3 +6,4 @@
 * Inline/method documentation 
 * Feature documentation
 * Feature should be togglable/possible to disable if possible and it makes sense
+* Python 3 syntax wherever possible
