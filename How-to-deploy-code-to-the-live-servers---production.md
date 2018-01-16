@@ -7,6 +7,14 @@
 
 Clone the sysadmin repo at https://github.com/CottageLabs/sysadmin
 
+You also need fabric installed:
+
+```
+sudo apt-get install fabric
+```
+
+Then:
+
 ```
 cd fabric/doaj
 fab update_doaj:branch=production,tag=thehotfixtag
