@@ -10,7 +10,9 @@
 
 4. when in the hotfix branch, git merge static_pages . Review that the changes look reasonable by the summary git outputs.
 
-5. Merge the hotfix/finish it and release it - https://github.com/DOAJ/doaj/wiki/How-to-create-and-merge-a-hotfix
+5. Merge the hotfix - https://github.com/DOAJ/doaj/wiki/How-to-create-and-merge-a-hotfix
+
+6. Release the code - https://github.com/DOAJ/doaj/wiki/How-to-deploy-code-to-the-live-server
 
 ## Why hotfix
 
