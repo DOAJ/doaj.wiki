@@ -30,3 +30,5 @@ Alternatively, the above steps can also be achieved in one command with:
 ```
 fab deploy_live:tag=thehotfixtag
 ```
+
+Note that the full release process can take up to 15 minutes
