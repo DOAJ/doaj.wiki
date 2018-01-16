@@ -20,10 +20,10 @@ Because git flow hotfix finish <hotfix> makes a tag for you. You need a tag to r
 
 Rebase static pages onto production.
 
-    ```
-    git checkout production && git pull
-    git checkout static_pages && git pull
-    git rebase -i production
-    ```
+```
+git checkout production && git pull
+git checkout static_pages && git pull
+git rebase -i production
+```
 
-    Fix any conflicts (i.e. Dom's changes conflict with hotfixes made to production or our releases). ```git status``` will tell you what to do at any time to mark conflicts as resolved after you've edited manually, cancel the rebase, whatever you need.
+Fix any conflicts (i.e. Dom's changes conflict with hotfixes made to production or our releases). ```git status``` will tell you what to do at any time to mark conflicts as resolved after you've edited manually, cancel the rebase, whatever you need.
