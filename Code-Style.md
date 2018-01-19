@@ -7,3 +7,5 @@
 * Feature documentation
 * Feature should be togglable/possible to disable if possible and it makes sense
 * Python 3 syntax wherever possible
+* Unit tests - tests should be parameterised wherever viable
+* When editing a core resource, be sure you have locked it
