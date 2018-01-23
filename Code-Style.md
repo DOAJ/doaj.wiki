@@ -9,3 +9,4 @@
 * Python 3 syntax wherever possible
 * Unit tests - tests should be parameterised wherever viable
 * When editing a core resource, be sure you have locked it
+* Unicode strings as much as possible
