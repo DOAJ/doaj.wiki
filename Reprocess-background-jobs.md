@@ -1,3 +1,13 @@
+# Use a script instead
+
+```shell
+cd /home/cloo/repl/production/doaj/src/doaj
+. ../../bin/activate
+DOAJENV=production python portality/scripts/requeue_background_job.py -s <status e.g. processing> -a <action e.g. ingest_articles>
+```
+
+# (DEPRECATED) Manually reprocessing background jobs
+
 ```python
 # first run the interpreter, then the code below goes into that
 # $ DOAJENV=production python
