@@ -17,3 +17,4 @@
 * When editing a core resource, be sure you have locked it
 * Unicode strings as much as possible
 * Format of migration directory names: YYYYMMDD_ISSUENO_NAME
+* Logging - all new logs should include a logrotate configuration that ensures they end up on S3 as part of the PR to introduce the new logging
