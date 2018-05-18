@@ -29,3 +29,9 @@ git rebase -i production
 ```
 
 Fix any conflicts (i.e. Dom's changes conflict with hotfixes made to production or our releases). ```git status``` will tell you what to do at any time to mark conflicts as resolved after you've edited manually, cancel the rebase, whatever you need.
+
+Finally, push the rebased branch back into github
+
+```
+git push --force origin static_pages
+```
