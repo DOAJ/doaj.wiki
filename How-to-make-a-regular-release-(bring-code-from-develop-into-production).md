@@ -23,6 +23,12 @@ Change timestamp and name of release as appropriate. This will become the name o
 
 ```
 git flow release start 2015-02-06_1639_name_of_release
+```
+
+At this point it's probably useful to increment the version number of the DOAJ in ```settings.py``` and ```setup.py```. This will be committed to the release branch.
+
+Finish the release with:
+```
 git flow release finish 2015-02-06_1639_name_of_release
 git checkout develop
 git push
