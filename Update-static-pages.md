@@ -6,7 +6,7 @@
 
     ```git diff production static_pages``` will show you additions introduced in ```static_pages``` in green - but may not be very useful otherwise as it will have all the recent development work that's in production in red colour.
 
-3. make a hotfix named something like 2015-02-03_1702_static_pages - see https://github.com/DOAJ/doaj/wiki/How-to-develop#but-its-really-urgent .
+3. make a hotfix named something like 2015-02-03_1702_static_pages - see https://github.com/DOAJ/doaj/wiki/How-to-create-and-merge-a-hotfix
 
 4. when in the hotfix branch, git merge static_pages . Review that the changes look reasonable by the summary git outputs.
 
